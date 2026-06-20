@@ -1,0 +1,8 @@
+12:25:56, 25.5, Normal, 179, Aman, maju
+12:25:57, 25.4, Normal, 98, Aman, maju
+12:25:58, 27.8, Normal, 159, Aman, maju
+12:25:59, 25.3, Normal, 103, Aman, maju
+12:47:18, 29.5, Normal, 136, Aman, maju
+12:47:19, 22.9, Normal, 157, Aman, maju
+12:47:21, 29.5, Normal, 11, BAHAYA! Berhenti!
+12:47:22, 31.0, Hangat, 15, Hati-hati, lambatkan

@@ -1,0 +1,15 @@
+11:49:27, 25.1, Normal, 187, Aman, maju
+11:49:28, 31.1, Hangat, 153, Aman, maju
+11:49:29, 25.9, Normal, 158, Aman, maju
+11:49:30, 44.7, PANAS! Waspada!, 101, Aman, maju
+11:49:31, 39.1, Hangat, 133, Aman, maju
+11:49:48, 31.4, Hangat, 52, Aman, maju
+11:49:49, 23.7, Normal, 46, Aman, maju
+11:49:50, 24.5, Normal, 160, Aman, maju
+11:49:51, 20.9, Normal, 79, Aman, maju
+11:49:52, 21.7, Normal, 93, Aman, maju
+11:49:53, 22.2, Normal, 130, Aman, maju
+11:51:43, 41.2, PANAS! Waspada!, 127, Aman, maju
+11:51:44, 35.0, Hangat, 155, Aman, maju
+11:51:45, 30.3, Hangat, 46, Aman, maju
+11:51:46, 34.5, Hangat, 24, Hati-hati, lambatkan

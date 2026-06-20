@@ -1,0 +1,5 @@
+Detik 0: Suhu = 25°C
+Detik 1: Suhu = 26°C
+Detik 2: Suhu = 27°C
+Detik 3: Suhu = 28°C
+Detik 4: Suhu = 29°C

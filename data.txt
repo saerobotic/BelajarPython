@@ -1,0 +1,4 @@
+Hello Robot!
+Sensor 1: Aktif
+Sensor 2: Aktif
+Sensor 3: Nonaktif
